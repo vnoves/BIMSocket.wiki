@@ -13,5 +13,7 @@ This project has been developed in July 2020 during the AEC Tech Hackathon.You c
 =====================================================
 
 *What problem does BIMSOCKet solve?*
+=====================================================
 
 *How does BIMSOCKet solves it goals?*
+=====================================================
