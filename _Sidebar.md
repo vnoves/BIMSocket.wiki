@@ -1,12 +1,12 @@
-* [**Home**](https://www.linkedin.com/in/novesvalentin/)<br/>
-Getting Started
-How it works
-How to use
-Operations
-Configuration
-Metrics
-Plugins
-End-to-End Examples
-Migration Guide
-FAQ: General
-FAQ: Operational
+* [**Home**](https://github.com/vnoves/BIMSocket)<br/>
+* [*Getting Started**](https://github.com/vnoves/BIMSocket)<br/>
+* [*How it works**](https://github.com/vnoves/BIMSocket)<br/>
+* [*How to use**](https://github.com/vnoves/BIMSocket)<br/>
+* [*Operations**](https://github.com/vnoves/BIMSocket)<br/>
+* [*Configuration**](https://github.com/vnoves/BIMSocket)<br/>
+* [*Metrics**](https://github.com/vnoves/BIMSocket)<br/>
+* [*Plugins**](https://github.com/vnoves/BIMSocket)<br/>
+* [*End-to-End Examples**](https://github.com/vnoves/BIMSocket)<br/>
+* [*Migration Guide**](https://github.com/vnoves/BIMSocket)<br/>
+* [*FAQ: General**](https://github.com/vnoves/BIMSocket)<br/>
+* [*FAQ: Operational**](https://github.com/vnoves/BIMSocket)<br/>
