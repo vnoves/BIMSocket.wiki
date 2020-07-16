@@ -1,5 +1,5 @@
 * [**Home**](https://github.com/vnoves/BIMSocket)<br/>
-* [**Getting Started**](https://github.com/vnoves/BIMSocket)<br/>
+* [**Getting Started**]
 * [**How it works**](https://github.com/vnoves/BIMSocket)<br/>
 * [**How to use**](https://github.com/vnoves/BIMSocket)<br/>
 * [**Operations**](https://github.com/vnoves/BIMSocket)<br/>
