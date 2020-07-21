@@ -44,4 +44,4 @@ For more details click [Here](https://firebase.google.com/docs/firestore/quickst
 
 2. Go to Get started
 
-3. Click on create a Database
+3. Click on create a Database and follow the steps
