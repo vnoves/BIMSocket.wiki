@@ -10,3 +10,5 @@
 **Unity VR to Revit**
 
 **Amazon Alexa to Firebase**
+
+**Adjustment of structural model from calculation software**
