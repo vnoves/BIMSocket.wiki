@@ -8,7 +8,7 @@
 * [**Dev Unity**](https://github.com/vnoves/BIMSocket/wiki/Dev-Unity)<br/>
 * [**Dev Rhino**](https://github.com/vnoves/BIMSocket/wiki/Dev-Rhino)<br/>
 * [**Dev VIM**](https://github.com/vnoves/BIMSocket/wiki/Dev-VIM)<br/>
-* [**Dev GoogleSpreadsheets**](https://github.com/vnoves/BIMSocket)<br/>
+* [**Dev GoogleSpreadsheets**](https://github.com/vnoves/BIMSocket/wiki/Dev-Google-Spreadsheets)<br/>
 * [**Planned features**](https://github.com/vnoves/BIMSocket/wiki/Planned-features)<br/>
 * [**Give us a hand**](https://github.com/vnoves/BIMSocket/wiki/Give-us-a-hand)<br/>
 * [**End-to-End Examples**](https://github.com/vnoves/BIMSocket/wiki/End-to-End-Examples)<br/>
