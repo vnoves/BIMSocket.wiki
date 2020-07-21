@@ -24,3 +24,9 @@
 =====================================================
 * https://medium.com/firebase-developers/sheets-to-firebase-33132e31935b
 * https://www.sohamkamani.com/blog/2017/03/09/sync-data-between-google-sheets-and-firebase/
+
+**Rhino**
+=====================================================
+* https://github.com/va3c/GHva3c
+* https://github.com/ubarevicius/RhinoToJson
+* https://github.com/ubarevicius/RCvA3C
