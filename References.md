@@ -14,3 +14,7 @@ https://threejs.org/docs/#api/en/loaders/ObjectLoader
 Unity:
 https://github.com/SaladLab/Json.Net.Unity3D
 https://github.com/Mcklem/JSONGameObject
+
+Google Spreadsheets:
+https://medium.com/firebase-developers/sheets-to-firebase-33132e31935b
+https://www.sohamkamani.com/blog/2017/03/09/sync-data-between-google-sheets-and-firebase/
