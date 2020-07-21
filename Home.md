@@ -28,6 +28,11 @@ BIMSOCKet is a bidirectional cloud socket to connect any type of 3D software in 
 *How does BIMSOCKet solves it goals?*
 =====================================================
 
+BIMSOCKet main goal is not only to communicate programs but to enhance the way we work in our industry. Our ultimate goal is create processes and workflows between all the different programs and make them work as whole.
+
+<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/PartsRobot.jpg' width='250' alt='Conections logo' />
+
+
 *Do you wanna help?*
 =====================================================
 
