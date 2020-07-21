@@ -4,15 +4,25 @@ First thing you need to do is get a Firebase database created.This will be the s
 
 <img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/1Database-01.png' width='500' alt='DataBase' />
 
+Go to Create Database for instruction on how to do this and get the Json with the credentials of the database
 
-
-Go to Create Database for instruction on how to do this.
-
-**2-Download the BIMSOCKet intaller**<br/>
+**2-Connect a program to the Database**<br/>
 ============================================================
+1. Download our installer
+2. Open any software you want to connect to the database
+3. Configure the credentials to connect to the database
+
+<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/Connection-01.png' width='500' alt='Connection' />
 
 **3-Upload a model from the platform you like**<br/>
 ============================================================
+Upload a model from the software that you like, find instructions here
+
+<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/UploadModel-01.png' width='500' alt='DataBase' />
 
 **4-You are all set**<br/>
 ============================================================
+Now you you are all set and can start making more connections to your database
+
+<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/MoreConection-01.png' width='500' alt='MoreConnections' />
+
