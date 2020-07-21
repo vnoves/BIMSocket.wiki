@@ -1,6 +1,6 @@
 **1-Create a DataBase**<br/>
 ============================================================
-First thing you need to do is get a [Firebase database created](https://github.com/vnoves/BIMSocket/wiki/Create-a-Socket-Database).This will be the socket that you will use to storage data and trigger a notification when something changes in our model
+First thing you need to do is get a [Firebase database created](https://github.com/vnoves/BIMSocket/wiki/Create-a-Socket-Database).This will be the socket that you will use to storage data and trigger a notification when something changes in any model
 
 <img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/1Database-01.png' width='500' alt='DataBase' />
 
