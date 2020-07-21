@@ -39,3 +39,9 @@ For more details click [Here](https://firebase.google.com/docs/firestore/quickst
 
 **Use our custom creator**
 =======================================================================================
+
+1. Go to [BIMSOCket website](https://bimsocket.rocks/)
+
+2. Go to Get started
+
+3. Click on create a Database
