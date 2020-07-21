@@ -15,8 +15,13 @@ This project has been developed in July 2020 during the AEC Tech Hackathon.You c
 
 BIMSOCKet is a bidirectional cloud socket to connect any type of 3D software in the industry in real time. For the hackathon we will connect Revit, a Three JS viewer and Unity (maybe be Rhino as well) to our socket and show how it works.
 
-*What problem does BIMSOCKet solve?*
+*What problems do we solve?*
 =====================================================
+*1.Save time*
+
+*2.Improve comunication in the AEC industry*
+
+*3.Allow new workflows and processes*
 
 *How does BIMSOCKet solves it goals?*
 =====================================================
