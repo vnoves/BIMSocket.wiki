@@ -20,6 +20,8 @@ BIMSOCKet is a bidirectional cloud socket to connect any type of 3D software in 
 *1.Save time*
 
 *2.Improve comunication in the AEC industry*
+<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/77-776466_communication-icons-communication-icon-png-white-transparent-png.png' width='250' alt='Conections logo' />
+
 
 *3.Allow new workflows and processes*
 
