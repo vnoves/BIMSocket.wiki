@@ -2,6 +2,7 @@
 ============================================================
 First thing you need to do is get a Firebase database created.This will be the socket that you will use to storage data and trigger a notification when something changes in our model
 
+https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/1Database-01.png
 
 Go to Create Database for instruction on how to do this.
 
