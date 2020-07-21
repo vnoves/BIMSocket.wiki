@@ -14,4 +14,5 @@
 * [**End-to-End Examples**](https://github.com/vnoves/BIMSocket/wiki/End-to-End-Examples)<br/>
 * [**FAQ**](https://github.com/vnoves/BIMSocket/wiki/FAQ)<br/>
 * [**References**](https://github.com/vnoves/BIMSocket/wiki/References)<br/>
+* [**Versions**](https://github.com/vnoves/BIMSocket/wiki/References)<br/>
 
