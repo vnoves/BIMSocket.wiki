@@ -4,11 +4,11 @@ First thing you need to do is get a [Firebase database created](https://github.c
 
 <img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/1Database-01.png' width='500' alt='DataBase' />
 
-Go to Create Database for instruction on how to do this and get the Json with the credentials of the database
+Go to [Create Database](https://github.com/vnoves/BIMSocket/wiki/Create-a-Socket-Database) for instruction on how to do this and get the Json with the credentials of the database
 
 **2-Connect a program to the Database**<br/>
 ============================================================
-1. Download our installer
+1. Download our [installer](https://github.com/vnoves/BIMSocket/wiki/Installer)
 2. Open any software you want to connect to the database
 3. Configure the credentials to connect to the database
 
