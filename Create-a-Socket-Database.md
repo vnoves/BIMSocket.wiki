@@ -9,13 +9,15 @@ You can create a Database yourself manually or you can user our custom express c
 
 3. Select a starting mode for your Cloud Firestore Security Rules:
 
-***Test mode***
-Good for getting started with the mobile and web client libraries, but allows anyone to read and overwrite your data. After testing, make sure to review the Secure your data section.
+   ***Test mode***
+   Good for getting started with the mobile and web client libraries, but allows anyone to read and overwrite your data. After testing, make sure to 
+   review the Secure your data section.
 
-To get started with the web, iOS, or Android SDK, select test mode.
+   To get started with the web, iOS, or Android SDK, select test mode.
 
-***Locked mode***
-Denies all reads and writes from mobile and web clients. Your authenticated application servers (C#, Go, Java, Node.js, PHP, Python, or Ruby) can still access your database.
+   ***Locked mode***
+   Denies all reads and writes from mobile and web clients. Your authenticated application servers (C#, Go, Java, Node.js, PHP, Python, or Ruby) can 
+   still access your database.
 
 To get started with the C#, Go, Java, Node.js, PHP, Python, or Ruby server client library, select locked mode.
 
