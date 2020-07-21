@@ -1,7 +1,7 @@
 * [**Home**](https://github.com/vnoves/BIMSocket/wiki)<br/>
 * [**Getting Started**](https://github.com/vnoves/BIMSocket/wiki/Getting-started)<br/>
 * [**Create a database**](https://github.com/vnoves/BIMSocket/wiki/Create-a-Socket-Database)<br/>
-* [**Installer**](https://github.com/vnoves/BIMSocket)<br/>
+* [**Installer**](https://github.com/vnoves/BIMSocket/wiki/Installer)<br/>
 * [**Dev Revit**](https://github.com/vnoves/BIMSocket)<br/>
 * [**Dev Three js viewer**](https://github.com/vnoves/BIMSocket)<br/>
 * [**Dev Unity**](https://github.com/vnoves/BIMSocket)<br/>
