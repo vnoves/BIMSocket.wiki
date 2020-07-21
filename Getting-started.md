@@ -16,7 +16,7 @@ Go to [Create Database](https://github.com/vnoves/BIMSocket/wiki/Create-a-Socket
 
 **3-Upload a model from the platform you like**<br/>
 ============================================================
-Upload a model from the software that you like, find instructions here
+[Upload a model](https://github.com/vnoves/BIMSocket/wiki/Upload-a-Model) from the software that you like, find instructions here
 
 <img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/UploadModel-01.png' width='500' alt='DataBase' />
 
