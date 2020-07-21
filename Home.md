@@ -31,7 +31,7 @@ BIMSOCKet is a bidirectional cloud socket to connect any type of 3D software in 
 *Do you wanna help?*
 =====================================================
 
-*1.Feel free to fix any of the reported issues*
+*1.Feel free to fix any of the [reported issues](https://github.com/vnoves/BIMSocket/issues)*
 
 *2.Add any features from the future list of improvements*
 
