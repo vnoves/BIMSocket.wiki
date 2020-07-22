@@ -55,7 +55,7 @@ Congrats! Your Firebase Realtime database has now been populated with the data f
 ========================================================================
 If you are feeling fancy, you can add a little more security to the Firebase database. Go to the Firebase Console -> Database and change your rules to the following.
 
-<img src='https://miro.medium.com/max/700/0*pg19WqAwUuQ6EgzG' width='400' alt='script logo' />
+<img src='https://miro.medium.com/max/700/0*pg19WqAwUuQ6EgzG' width='600' alt='script logo' />
 
 You’ll have to implement Firebase Authentication on your prototype, so that your users can read the data. Setting the write method to false means only your spreadsheet can write to the database.
 
@@ -63,7 +63,7 @@ You’ll have to implement Firebase Authentication on your prototype, so that yo
 ========================================================================
 In the sheet if your id starts with 0 and increments by 1, then the script will generate an array instead of a key value pairs.
 
-<img src='https://miro.medium.com/max/700/1*qRgFM3IT09HP3G1V0Zut7Q.png' width='400' alt='script logo' />
+<img src='https://miro.medium.com/max/700/1*qRgFM3IT09HP3G1V0Zut7Q.png' width='600' alt='script logo' />
 
 
 **Nested data**
