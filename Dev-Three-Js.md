@@ -1,3 +1,6 @@
+**Access the viewer**
+=========================================================================
+
 The three Js viewer is hosted on https://viewer.bimsocket.rocks/
 
 You have to drop a json file with the following information on the loader
@@ -14,9 +17,13 @@ You have to drop a json file with the following information on the loader
     "measurementId": "xxxxxxxxxxxx"
 }
 ```
-
 <img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/ViewerFiler.PNG' width='450' alt='viewer loader' />
 
+
+**Development**
+=========================================================================
+
+We use the following libraries to call Firebase
 
 ```javascript
 
@@ -30,6 +37,7 @@ You have to drop a json file with the following information on the loader
 <script src="https://www.gstatic.com/firebasejs/7.16.0/firebase-firestore.js"></script>
 
 ```
+We use the following function to load the Json file
 
 ```javascript
 function loadModel(modelName) {
@@ -73,3 +81,10 @@ function loadModel(modelName) {
     });
 ```
 
+We use the following code to upload our model
+
+```javascript
+     var localModel = modelObj.toJSON();
+            db.collection('models').doc(modelName).update(localModel);
+            DesactivateToggleMove();
+```
