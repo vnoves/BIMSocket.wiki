@@ -1,4 +1,21 @@
-Three js Viewer
+The three Js viewer is hosted on https://viewer.bimsocket.rocks/
+
+You have to drop a json file with the following information on the loader
+
+```json
+{
+    "apiKey": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "authDomain": "yourdataBase.firebaseapp.com",
+    "databaseURL": "https://yourdataBase.firebaseio.com",
+    "projectId": "yourdataBase-db",
+    "storageBucket": "yourdataBase.appspot.com",
+    "messagingSenderId": "xxxxxxxxxxxx",
+    "appId": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "measurementId": "xxxxxxxxxxxx"
+}
+```
+
+<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/ViewerFiler.PNG' width='450' alt='viewer loader' />
 
 
 ```javascript
@@ -56,15 +73,3 @@ function loadModel(modelName) {
     });
 ```
 
-```json
-{
-    "apiKey": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-    "authDomain": "yourdataBase.firebaseapp.com",
-    "databaseURL": "https://yourdataBase.firebaseio.com",
-    "projectId": "yourdataBase-db",
-    "storageBucket": "yourdataBase.appspot.com",
-    "messagingSenderId": "xxxxxxxxxxxx",
-    "appId": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-    "measurementId": "xxxxxxxxxxxx"
-}
-```
