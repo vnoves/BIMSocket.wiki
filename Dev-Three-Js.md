@@ -18,7 +18,7 @@ You have to drop a json file with the following information on the loader
 }
 ```
 <img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/ViewerFiler.PNG' width='450' alt='viewer loader' />
-
+<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/ViewerSnapshot.PNG' width='450' alt='viewer loader' />
 
 **Development**
 =========================================================================
