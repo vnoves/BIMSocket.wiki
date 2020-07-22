@@ -1,7 +1,7 @@
 **Here is a list of the planned features**
 ==========================================================
 
-* Migration to latest Json format<br/>
+* Migration to latest [json](https://github.com/mrdoob/three.js/wiki/JSON-Object-Scene-format-4)/[glTF](https://www.khronos.org/gltf/) format<br/>
 * Tekla connector<br/>
 * Forge conector<br/>
 * Sketchup connector
