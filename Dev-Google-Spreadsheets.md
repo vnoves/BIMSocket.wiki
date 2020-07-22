@@ -40,13 +40,13 @@ This will add an appsscript.json file to your project. Replace the contents with
 
 In the menu, go to Run -> Run function -> initialize. You’ll see a prompt to review and accept the permissions. This allows the App Script project to access the spreadsheet and upload data to Firebase. Click “Review Permissions” and then click “Allow.”
 
-<img src='https://miro.medium.com/max/513/0*ZMYRt0JeooWGqiM9' width='300' alt='script logo' /> <br/>
+<img src='https://miro.medium.com/max/513/0*ZMYRt0JeooWGqiM9' width='400' alt='script logo' /> <br/>
 
 <img src='https://miro.medium.com/max/499/0*-GQoMinePLCCsSp1' width='400' alt='script logo' />
 
 Congrats! Your Firebase Realtime database has now been populated with the data from your spreadsheet! Any further edits will sync seamlessly and you can even share your spreadsheet with other people.
 
-<img src='https://miro.medium.com/max/700/0*RKpkuphNeiJg-MBk' width='300' alt='script logo' />
+<img src='https://miro.medium.com/max/700/0*RKpkuphNeiJg-MBk' width='400' alt='script logo' />
 
 
 **Tip & Tricks**
