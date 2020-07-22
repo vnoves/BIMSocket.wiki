@@ -9,7 +9,7 @@ Go to [Create Database](https://github.com/vnoves/BIMSocket/wiki/Create-a-Socket
 **Step 3: Create your spreadsheet and populate it**
 ========================================================================
 
-<img src='https://miro.medium.com/max/700/0*jxMm8b-0r5aDxZPo' width='550' alt='Conections logo' />
+<img src='https://miro.medium.com/max/700/0*jxMm8b-0r5aDxZPo' width='800' alt='Conections logo' />
 
 
 The first row contains your keys. The first key should be set to “id” and each row should be labeled with the corresponding number, starting with “1”. An easy way to set the id for each row in column A is to enter this formula “=COUNTA($B$2:B2)” into cell A2 and then apply that to all rows.
