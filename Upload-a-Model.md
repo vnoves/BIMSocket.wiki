@@ -18,7 +18,7 @@
 1. Open a Revit Model
 2. Go to a 3D view
 3. Make sure you have a credentials.json file in C:\Users\yourname\AppData\Roaming\Autodesk\Revit\Addins\2020 with the following informtion
-```
+```json
 {
     "apiKey": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
     "authDomain": "yourdataBase.firebaseapp.com",
