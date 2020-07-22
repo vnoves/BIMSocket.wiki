@@ -1,4 +1,4 @@
-Create your own connector
+If you want to create your own connector use the code below to get your software connected and then attach any event that you desire to it
 
 ### Connect to DB
 
