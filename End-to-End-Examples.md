@@ -5,7 +5,7 @@
 
 **Three js viewer to Unity**
 
-<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/UnitySnapshot.PNG' width='250' alt='Conections logo' href="https://youtu.be/O-MGpWdx4Qs"/>
+[<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/UnitySnapshot.PNG' width='250' alt='Conections logo'/>](https://youtu.be/O-MGpWdx4Qs)
 
 
 
