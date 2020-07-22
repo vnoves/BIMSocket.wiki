@@ -19,7 +19,7 @@ You can add as many rows or columns as you need.
 ========================================================================
 In the menu, go to Tools -> Script editor
 
-<img src='https://miro.medium.com/max/254/0*i_DbovsrbQbrHLEv' width='500' alt='script logo' />
+<img src='https://miro.medium.com/max/254/0*i_DbovsrbQbrHLEv' width='300' alt='script logo' />
 
 **Step 5: Start the sync**
 ========================================================================
