@@ -35,3 +35,9 @@
 <img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/BIMSocket.PNG' width='250' alt='Conections logo' />
 
 4. You have just exported your model to the Database. Remember that if there was a previous model uploaded will be overridden
+
+
+**Google Spreadsheet uploader**
+======================================================
+
+With google spreadsheet as soon as you create a connection with your database anything you fill there will be uploaded, so if you want to do it this way go to the [Google spreadsheet section](https://github.com/vnoves/BIMSocket/wiki/Dev-Google-Spreadsheets)
