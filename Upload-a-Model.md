@@ -6,15 +6,15 @@
 3. Make sure you have a credentials.json file in C:\Users\yourname\AppData\Roaming\Autodesk\Revit\Addins\2020 with the following informtion
 
 ```{<br/>
-    "apiKey": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",<br/>
-    "authDomain": "yourdataBase.firebaseapp.com",<br/>
-    "databaseURL": "https://yourdataBase.firebaseio.com",<br/>
-    "projectId": "yourdataBase-db",<br/>
-    "storageBucket": "yourdataBase.appspot.com",<br/>
-    "messagingSenderId": "xxxxxxxxxxxx",<br/>
-    "appId": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",<br/>
-    "measurementId": "xxxxxxxxxxxx"<br/>
-}<br/>
+    "apiKey": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "authDomain": "yourdataBase.firebaseapp.com",
+    "databaseURL": "https://yourdataBase.firebaseio.com",
+    "projectId": "yourdataBase-db",
+    "storageBucket": "yourdataBase.appspot.com",
+    "messagingSenderId": "xxxxxxxxxxxx",
+    "appId": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "measurementId": "xxxxxxxxxxxx"
+}
 ```
 3. Select the export button under Addins>>BIMSocket>>Export Model
 
