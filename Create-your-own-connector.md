@@ -1,14 +1,8 @@
 Create your own connector
 
+### Connect to DB
+
 ```csharp
-internal class FireBaseConnection
-{
-
-    static string  CollectionName { get; set; }
-    static string DocumentName { get; set; }
-
-    private static FirestoreDb firestoreDb;
-
     /// <summary>
     /// Connect to Firestore database
     /// </summary>
@@ -34,7 +28,11 @@ internal class FireBaseConnection
         }
 
     }
+```
 
+### Send complete model to DB
+
+```csharp
     /// <summary>
     /// Send a first model to Firestore
     /// </summary>
@@ -50,7 +48,12 @@ internal class FireBaseConnection
         await models.SetAsync(obj);
 
     }
+```
 
+### Send changes to DB
+
+
+```csharp
     /// <summary>
     /// Send changes to DB
     /// </summary>
@@ -87,9 +90,12 @@ internal class FireBaseConnection
         }
     }
 
+```
+### Get model from server
 
+```csharp
     /// <summary>
-    /// 
+    /// Get Model From Server
     /// </summary>
     /// <param name="CollectionName"></param>
     /// <param name="DocumentName"></param>
@@ -114,7 +120,10 @@ internal class FireBaseConnection
 
         return RootObject;
     }
+```
+### Receive changes from DB
 
+```csharp
     /// <summary>
     /// Create a listener to receive changes from Firebase
     /// </summary>
@@ -149,66 +158,5 @@ internal class FireBaseConnection
         }
     }
 
-
-    private static void FillEmptyChildren(Rootobject serverModel)
-    {
-        foreach (var item in serverModel._object.children)
-        {
-            if (item.children == null)
-            {
-                item.children = new Children[] { };
-            }
-        }
-
-        foreach (Geometry item in serverModel.geometries)
-        {
-            if (item.data.uvs == null)
-            {
-                item.data.uvs = new object[0];
-            }
-            item.data.visible = true;
-            item.data.scale = 1;
-            item.data.castShadow = true;
-            item.data.doubleSided = true;
-            item.data.receiveShadow = true;
-
-        }
-    }
-
-    private static void UpdateRootObject<T>(List<T> RootChildren, List<T> obj)
-    {
-        var objectChildrens = new List<T>();
-        objectChildrens.AddRange(RootChildren);
-        for (int i = 0; i < objectChildrens.Count; i++)
-        {
-            var item = objectChildrens[i];
-            var existingObjectToUpdate = obj.Where(x => CompareUid(x, item)).FirstOrDefault();
-            if (existingObjectToUpdate != null)
-            {
-                RootChildren[i] = existingObjectToUpdate;
-                obj.Remove(existingObjectToUpdate);
-            }
-
-        }
-        if (obj.Any())
-        {
-            foreach (var item in obj)
-            {
-                RootChildren.Add(item);
-            }
-        }
-    }
-
-    private static bool CompareUid(object x, object item)
-    {
-        if (x is Geometry)
-            return ((Geometry)x).uuid == ((Geometry)item).uuid;
-        if (x is Child)
-            return ((Child)x).uuid == ((Child)item).uuid;
-        if (x is Material)
-            return ((Material)x).uuid == ((Material)item).uuid;
-        else
-            return false;
-    }
-}
 ```
+   
