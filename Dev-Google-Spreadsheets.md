@@ -18,7 +18,8 @@ You can add as many rows or columns as you need.
 **Step 4: Create your Apps Script project**
 ========================================================================
 In the menu, go to Tools -> Script editor
-<img src='https://miro.medium.com/max/254/0*i_DbovsrbQbrHLEvv' width='500' alt='Conections logo' />
+
+<img src='https://miro.medium.com/max/254/0*i_DbovsrbQbrHLEv' width='500' alt='script logo' />
 
 **Step 5: Start the sync**
 ========================================================================
