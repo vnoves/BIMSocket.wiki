@@ -14,8 +14,8 @@
     "messagingSenderId": "xxxxxxxxxxxx",<br/>
     "appId": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",<br/>
     "measurementId": "xxxxxxxxxxxx"<br/>
-```}<br/>
-
+}<br/>
+```
 3. Select the export button under Addins>>BIMSocket>>Export Model
 
 <img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/BIMSocket.PNG' width='250' alt='Conections logo' />
