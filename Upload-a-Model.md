@@ -7,7 +7,7 @@
 5. If you have not added a document select "Add Document"
 6. Select "Start Collection" and upload your document
 
-<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/FirebaseStructure.PNG' width='600' alt='Conections logo' />
+<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/FirebaseStructure.PNG' width='800' alt='Conections logo' />
 
 7. You are all set
 
