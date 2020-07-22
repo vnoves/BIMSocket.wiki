@@ -31,7 +31,7 @@ Replace the “spreadsheetID” placeholder with your own. The ID is the bolded 
 Replace the “firebaseUrl” placeholder with your database URL from Step 2. Make sure to include the trailing slash (e.g. https://sheets-sample-test.firebaseio.com/) otherwise it will throw an error.
 In your menu, go to View -> Show manifest file, which will add a file called appsscript.json.
 
-<img src='https://miro.medium.com/max/262/0*Whm6eUCaQD6h9Ug-' width='300' alt='script logo' />
+<img src='https://miro.medium.com/max/262/0*Whm6eUCaQD6h9Ug-' width='400' alt='script logo' />
 
 This will add an appsscript.json file to your project. Replace the contents with the following snippet.
 
@@ -55,7 +55,7 @@ Congrats! Your Firebase Realtime database has now been populated with the data f
 ========================================================================
 If you are feeling fancy, you can add a little more security to the Firebase database. Go to the Firebase Console -> Database and change your rules to the following.
 
-<img src='https://miro.medium.com/max/700/0*pg19WqAwUuQ6EgzG' width='300' alt='script logo' />
+<img src='https://miro.medium.com/max/700/0*pg19WqAwUuQ6EgzG' width='400' alt='script logo' />
 
 You’ll have to implement Firebase Authentication on your prototype, so that your users can read the data. Setting the write method to false means only your spreadsheet can write to the database.
 
@@ -63,7 +63,7 @@ You’ll have to implement Firebase Authentication on your prototype, so that yo
 ========================================================================
 In the sheet if your id starts with 0 and increments by 1, then the script will generate an array instead of a key value pairs.
 
-<img src='https://miro.medium.com/max/700/1*qRgFM3IT09HP3G1V0Zut7Q.png' width='300' alt='script logo' />
+<img src='https://miro.medium.com/max/700/1*qRgFM3IT09HP3G1V0Zut7Q.png' width='400' alt='script logo' />
 
 
 **Nested data**
@@ -71,11 +71,11 @@ In the sheet if your id starts with 0 and increments by 1, then the script will 
 
 When converting a table to JSON, it’s only possible to do one level of nesting. But what if you need nested data? The script provided above has a special function that lets you create a nested object. Simple name the title of the column with the path of the object join key using a double underscore __. If you want to nest street under address you can simply say ‘address__street’, this means you cannot have a column named just address in your sheet.
 
-<img src='https://miro.medium.com/max/700/0*annvbmCu3wsOmI0Z' width='300' alt='script logo' />
+<img src='https://miro.medium.com/max/700/0*annvbmCu3wsOmI0Z' width='400' alt='script logo' />
 
 This will generate an object like the one below, and you can also nest at any level.
 
-<img src='https://miro.medium.com/max/700/1*MdwYuQeQOsisQ_7i4Eif-Q.png' width='300' alt='script logo' />
+<img src='https://miro.medium.com/max/700/1*MdwYuQeQOsisQ_7i4Eif-Q.png' width='400' alt='script logo' />
 
 More details [Here](https://medium.com/firebase-developers/sheets-to-firebase-33132e31935b)
 
