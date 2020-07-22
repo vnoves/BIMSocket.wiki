@@ -71,11 +71,11 @@ In the sheet if your id starts with 0 and increments by 1, then the script will 
 
 When converting a table to JSON, it’s only possible to do one level of nesting. But what if you need nested data? The script provided above has a special function that lets you create a nested object. Simple name the title of the column with the path of the object join key using a double underscore __. If you want to nest street under address you can simply say ‘address__street’, this means you cannot have a column named just address in your sheet.
 
-<img src='https://miro.medium.com/max/700/0*annvbmCu3wsOmI0Z' width='400' alt='script logo' />
+<img src='https://miro.medium.com/max/700/0*annvbmCu3wsOmI0Z' width='600' alt='script logo' />
 
 This will generate an object like the one below, and you can also nest at any level.
 
-<img src='https://miro.medium.com/max/700/1*MdwYuQeQOsisQ_7i4Eif-Q.png' width='400' alt='script logo' />
+<img src='https://miro.medium.com/max/700/1*MdwYuQeQOsisQ_7i4Eif-Q.png' width='600' alt='script logo' />
 
 More details [Here](https://medium.com/firebase-developers/sheets-to-firebase-33132e31935b)
 
