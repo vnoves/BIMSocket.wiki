@@ -1,3 +1,17 @@
+**FireBase Uploader**
+======================================================
+1. Go to [FireBase console](https://console.firebase.google.com/)
+2. Select your database
+3. Go to Database on the left
+4. If you have not created a collection select "Create collection"
+5. If you have not added a document select "Add Document"
+6. Select "Start Collection" and upload your document
+
+<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/FirebaseStructure.PNG' width='250' alt='Conections logo' />
+
+7. You are all set
+
+
 **Revit Uploader**
 ======================================================
 
