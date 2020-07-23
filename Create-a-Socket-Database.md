@@ -37,7 +37,7 @@ Click Done.
 
 For more details click [Here](https://firebase.google.com/docs/firestore/quickstart)
 
-**Use our custom creator**
+**Use our custom creator (Comming Soon)**
 =======================================================================================
 
 1. Go to [BIMSOCket website](https://bimsocket.rocks/)
