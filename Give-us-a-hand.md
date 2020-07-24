@@ -18,6 +18,6 @@ We would love to have someone to help us improve our UI/UX
 
 **BIM Knowledge**
 =================================================
-We need to create crazy workflows between programs so if you have ideas, let us know!
+We need to create crazy workflows between programs, so if you have ideas, let us know!
 
 
