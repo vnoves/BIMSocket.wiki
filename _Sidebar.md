@@ -17,4 +17,5 @@
 * [**Contribute**](https://github.com/vnoves/BIMSocket/blob/master/CONTRIBUTING.md)<br/>
 * [**References**](https://github.com/vnoves/BIMSocket/wiki/References)<br/>
 * [**Versions**](https://github.com/vnoves/BIMSocket/wiki/Versions)<br/>
+* [**Authors**](https://github.com/vnoves/BIMSocket/wiki/Authors)<br/>
 
