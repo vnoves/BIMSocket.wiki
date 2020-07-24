@@ -6,7 +6,7 @@ We need product owners to lead our socket or any other features of our tool.
 
 **Developers**
 =================================================
-Our tools uses all kind of solutions so we need developers of all the flavors: C#, C++, Javascript, Python, Swift, NodeJs.
+Our tools use all kinds of solutions, so we need developers of all the flavors: C#, C++, Javascript, Python, Swift, NodeJs
 
 **Graphic Designers**
 =================================================
