@@ -16,6 +16,10 @@
 
 [<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/RhinoThress.PNG' width='600' alt='Conections logo'/>](https://youtu.be/MLeMvx0pGA4)
 
+**Rhino to VIM**
+
+[<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/RhinoToVIM.PNG' width='600' alt='Conections logo'/>](https://youtu.be/XAJK_efokMw)
+
 **Geometry calculations in Unity to Revit**
 
 **Input data from the field**
