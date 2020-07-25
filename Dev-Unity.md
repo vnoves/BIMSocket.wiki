@@ -2,17 +2,25 @@
 
 Create a new object on the scene and rename it to "MeshImport"<br/>
 
+<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/MeshImport.PNG' width='400' alt='BIMSocket logo' />
+
 **Add a Mesh Filter**
 
 Add mesh filter to the "MeshImport"object<br/>
+
+<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/MeshFilter.PNG' width='400' alt='BIMSocket logo' />
 
 **Add a Mesh Renderer**
 
 Add mesh Renderer to the "MeshImport"object<br/>
 
+<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/MeshRenderer.PNG' width='400' alt='BIMSocket logo' />
+
 **Add a Custom Script**
 
 Add a custom script and rename it to "MeshImporter"<br/>
+
+<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/CreateMeshImporterCustom.PNG' width='400' alt='BIMSocket logo' />
 
 
 This is the script that will import/export things from/to to Firebase
