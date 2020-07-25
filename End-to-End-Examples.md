@@ -20,6 +20,11 @@
 
 [<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/RhinoToVIM.PNG' width='600' alt='Conections logo'/>](https://youtu.be/XAJK_efokMw)
 
+**Revit and PowerBI**
+
+[<img src='https://github.com/vnoves/BIMSocket/blob/master/Socket/Resources/RevitToPowerBI.PNG' width='600' alt='Conections logo'/>](https://youtu.be/aOQ5ZGeueAg)
+
+
 **Geometry calculations in Unity to Revit**
 
 **Input data from the field**
